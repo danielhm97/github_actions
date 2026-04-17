@@ -43,4 +43,4 @@ def predict(data: HousingData):
     # Make prediction
     prediction = model.predict(features)
     
-    return {"predicted_price": prediction[0]}
+    return {"predicted_price": prediction[0], "message": "David se la come"}
